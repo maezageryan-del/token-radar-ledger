@@ -56,6 +56,10 @@ transactions at cheapest-chain gas, 2.75 hands-on hours. *Farm now* clears fees 
 a break-even drop share, an exit trigger, nearest priced peers with leave-one-out misses,
 and an 8-step category-aware farm plan. Dashboard controls recompute verdicts live.
 
+## How to read this board
+
+Each rank range is the P10–P90 span across 120 seeded bootstrap refits of both models — a wide range means the ordering is fragile, not that the value is precise. The implied-value band applies leave-one-out miss multipliers, so it reflects how far the models actually missed on held-out peers. At the default plan ($10,000, 12 weeks), *Farm now* clears fees and carry, *Marginal* clears fees only, and *Skip* clears neither. Move the dashboard controls — deposit, drop share, weeks, carry, gas — and every verdict re-prices live, so check a protocol at your own plan before acting on its default badge.
+
 ## Measured validation (snapshot 2026-11-14)
 
 - 198 ranked (40 watchlist, 20 off-list, 138 early); 94 priced comps; 518 peers.
